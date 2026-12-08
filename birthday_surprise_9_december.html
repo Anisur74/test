@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>শুভ জন্মদিন আমার ভালোবাসা! ❤️ | 9 December</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Playfair Display, Great Vibes, Hind Siliguri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Hind+Siliguri:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================
+           CUSTOM LUXURY THEME & ANIMATIONS
+           ========================================= */
+        :root {
+            --velvet-dark: #1a0206;
+            --velvet-mid: #4a0410;
+            --crimson: #800018;
+            --ruby: #c9184a;
+            --gold-bright: #ffd700;
+            --gold-champagne: #f5d08a;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            background: radial-gradient(circle at top center, #4a0410 0%, #240208 55%, #120104 100%);
+            color: #fff5f7;
+            font-family: 'Hind Siliguri', sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        .font-serif-luxury {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .font-bengali {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        /* Background Canvas */
+        #bg-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Gold Shimmer Text */
+        .gold-text {
+            background: linear-gradient(120deg, #d4a348 0%, #fff3c4 28%, #ffd700 50%, #f5d08a 75%, #c99232 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: shimmer 4s linear infinite;
+        }
+
+        @keyframes shimmer {
+            to { background-position: 200% center; }
+        }
+
+        /* Luxury Glass Card */
+        .luxury-card {
+            background: linear-gradient(145deg, rgba(74, 4, 16, 0.72), rgba(26, 2, 6, 0.85));
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(245, 208, 138, 0.35);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 0 25px rgba(201, 24, 74, 0.18);
+        }
+
+        /* Glowing Gold Button */
+        .btn-luxury {
+            background: linear-gradient(135deg, #a40622 0%, #c9184a 50%, #800018 100%);
+            border: 1.5px solid #f5d08a;
+            box-shadow: 0 0 25px rgba(201, 24, 74, 0.55), 0 0 12px rgba(255, 215, 0, 0.3);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+        }
+
+        .btn-luxury:hover {
+            transform: translateY(-2px) scale(1.03);
+            box-shadow: 0 0 35px rgba(201, 24, 74, 0.8), 0 0 20px rgba(255, 215, 0, 0.55);
+            filter: brightness(1.08);
+        }
+
+        .btn-luxury:active {
+            transform: scale(0.97);
+        }
+
+        /* =========================================
+           STAGE 1: LUXURY GIFT BOX ANIMATION
+           ========================================= */
+        .gift-wrapper {
+            position: relative;
+            width: 170px;
+            height: 170px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .gift-wrapper:hover {
+            transform: scale(1.05);
+        }
+
+        .gift-aura {
+            position: absolute;
+            inset: -25px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.35) 0%, rgba(201, 24, 74, 0.25) 45%, transparent 72%);
+            animation: pulseAura 2.4s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes pulseAura {
+            0%, 100% { transform: scale(0.95); opacity: 0.75; }
+            50% { transform: scale(1.12); opacity: 1; }
+        }
+
+        .gift-box {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            animation: floatGift 3s ease-in-out infinite;
+        }
+
+        @keyframes floatGift {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .gift-body {
+            position: absolute;
+            bottom: 0;
+            left: 15px;
+            width: 140px;
+            height: 105px;
+            background: linear-gradient(135deg, #b80f2e 0%, #7a0016 100%);
+            border-radius: 10px;
+            border: 1.5px solid rgba(245, 208, 138, 0.45);
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.6), inset 0 -10px 20px rgba(0,0,0,0.35);
+            overflow: hidden;
+        }
+
+        .gift-ribbon-v {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+            width: 24px;
+            height: 100%;
+            background: linear-gradient(90deg, #c99232, #ffe28a, #d4a348);
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+        }
+
+        .gift-lid {
+            position: absolute;
+            top: 34px;
+            left: 7px;
+            width: 156px;
+            height: 36px;
+            background: linear-gradient(135deg, #d1173b 0%, #8f001b 100%);
+            border-radius: 8px;
+            border: 1.5px solid rgba(255, 215, 0, 0.55);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+            z-index: 3;
+            transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.7s ease;
+        }
+
+        .gift-lid-ribbon {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+            width: 26px;
+            height: 100%;
+            background: linear-gradient(90deg, #c99232, #fff1b8, #d4a348);
+        }
+
+        .gift-bow {
+            position: absolute;
+            top: -26px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 76px;
+            height: 32px;
+        }
+
+        .bow-loop {
+            position: absolute;
+            width: 34px;
+            height: 26px;
+            border: 5px solid #ffd700;
+            border-radius: 50% 50% 0 50%;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.35), rgba(201, 146, 50, 0.2));
+            box-shadow: 0 0 12px rgba(255, 215, 0, 0.45);
+        }
+
+        .bow-loop.left {
+            left: 3px;
+            transform: rotate(-18deg);
+        }
+
+        .bow-loop.right {
+            right: 3px;
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(18deg);
+        }
+
+        .bow-knot {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #fff5c2, #d4a348);
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+        }
+
+        /* Open Lid Animation */
+        .gift-open .gift-lid {
+            transform: translateY(-95px) rotate(-18deg) scale(1.08);
+            opacity: 0;
+        }
+
+        .gift-open .gift-body {
+            animation: popBox 0.6s ease forwards;
+        }
+
+        @keyframes popBox {
+            0% { transform: scale(1); }
+            40% { transform: scale(1.08, 0.92); }
+            100% { transform: scale(1); }
+        }
+
+        /* =========================================
+           STAGE 2: RED VELVET BIRTHDAY CAKE
+           ========================================= */
+        .cake-container {
+            position: relative;
+            width: 240px;
+            height: 210px;
+            margin: 0 auto;
+        }
+
+        .cake-plate {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 230px;
+            height: 18px;
+            background: linear-gradient(90deg, #b8862d, #fff0b3, #d4a348, #9c6f21);
+            border-radius: 50%;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.65);
+        }
+
+        .cake-tier-bottom {
+            position: absolute;
+            bottom: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 195px;
+            height: 68px;
+            background: linear-gradient(180deg, #b31237 0%, #7d0622 100%);
+            border-radius: 14px 14px 10px 10px;
+            border-bottom: 3px solid #f5d08a;
+            box-shadow: inset 0 6px 12px rgba(255, 255, 255, 0.15), 0 8px 18px rgba(0,0,0,0.45);
+            overflow: hidden;
+        }
+
+        .cake-tier-top {
+            position: absolute;
+            bottom: 78px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 140px;
+            height: 54px;
+            background: linear-gradient(180deg, #c9184a 0%, #8a0826 100%);
+            border-radius: 12px 12px 8px 8px;
+            border-bottom: 3px solid #f5d08a;
+            box-shadow: inset 0 6px 10px rgba(255, 255, 255, 0.18), 0 6px 14px rgba(0,0,0,0.35);
+            overflow: hidden;
+        }
+
+        /* Cream Frosting Drips */
+        .frosting {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 18px;
+            background: linear-gradient(180deg, #fff5f7 0%, #f5d08a 100%);
+            border-radius: 10px 10px 50% 50%;
+            opacity: 0.92;
+        }
+
+        .gold-dots {
+            position: absolute;
+            bottom: 12px;
+            width: 100%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .gold-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 30%, #fff8d6, #d4a348);
+            box-shadow: 0 0 6px rgba(255, 215, 0, 0.7);
+        }
+
+        /* Candles */
+        .candles-row {
+            position: absolute;
+            bottom: 132px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 24px;
+            z-index: 4;
+        }
+
+        .candle {
+            position: relative;
+            width: 12px;
+            height: 44px;
+            background: repeating-linear-gradient(
+                -45deg,
+                #fff5f7,
+                #fff5f7 5px,
+                #f5d08a 5px,
+                #f5d08a 10px
+            );
+            border-radius: 4px 4px 2px 2px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+        }
+
+        .wick {
+            position: absolute;
+            top: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 6px;
+            background: #2b1810;
+        }
+
+        .flame {
+            position: absolute;
+            top: -26px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 14px;
+            height: 22px;
+            background: radial-gradient(ellipse at bottom, #ffffff 10%, #ffe066 45%, #ff7b00 85%, transparent 100%);
+            border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+            box-shadow: 0 0 16px #ffae00, 0 0 30px rgba(255, 166, 0, 0.7);
+            animation: flicker 0.18s ease-in-out infinite alternate;
+            transform-origin: bottom center;
+            transition: opacity 0.35s ease, transform 0.35s ease;
+        }
+
+        .flame.out {
+            opacity: 0;
+            transform: translateX(-50%) scale(0.1);
+            animation: none;
+        }
+
+        @keyframes flicker {
+            0% { transform: translateX(-50%) scale(1) rotate(-2deg); }
+            100% { transform: translateX(-50%) scale(1.06, 0.94) rotate(2deg); }
+        }
+
+        /* Rising Smoke Wisp */
+        .smoke {
+            position: absolute;
+            top: -22px;
+            left: 50%;
+            width: 8px;
+            height: 8px;
+            background: rgba(230, 220, 225, 0.55);
+            border-radius: 50%;
+            filter: blur(3px);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .smoke.rising {
+            animation: smokeRise 1.8s ease-out forwards;
+        }
+
+        @keyframes smokeRise {
+            0% { transform: translate(-50%, 0) scale(0.8); opacity: 0.75; }
+            50% { transform: translate(-25%, -28px) scale(1.8); opacity: 0.45; }
+            100% { transform: translate(-75%, -60px) scale(2.8); opacity: 0; }
+        }
+
+        /* =========================================
+           WAX SEAL & LOVE LETTER
+           ========================================= */
+        .wax-seal {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #d91e43, #800018 70%, #4d000e 100%);
+            border: 2px solid #f5d08a;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6), inset 0 0 12px rgba(255, 215, 0, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .wax-seal:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.55);
+        }
+
+        .letter-content {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: max-height 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.8s ease;
+        }
+
+        .letter-content.open {
+            max-height: 600px;
+            opacity: 1;
+        }
+
+        /* Fade-in Entrance Utilities */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="selection:bg-rose-700 selection:text-amber-200">
+
+    <!-- Fullscreen Interactive Canvas for Petals, Sparkles & Heart Fireworks -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Floating Audio Mute / Unmute Button (Shown after opening surprise) -->
+    <button id="audio-toggle"
+            aria-label="Toggle Music"
+            class="fixed top-4 right-4 z-50 hidden items-center gap-2 px-3.5 py-2 rounded-full luxury-card text-amber-200 text-xs sm:text-sm font-medium hover:border-amber-300 transition cursor-pointer">
+        <span id="audio-icon">🔊</span>
+        <span id="audio-label" class="hidden sm:inline">মিউজিক চালু</span>
+    </button>
+
+    <!-- ==========================================================
+         STAGE 1: THE SURPRISE CURTAIN (INTRO SCREEN)
+         ========================================================== -->
+    <section id="stage-1" class="relative z-10 min-h-screen w-full flex flex-col items-center justify-center px-5 py-10 text-center transition-opacity duration-700">
+        <!-- Gold Date Badge -->
+        <div class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full border border-amber-300/50 bg-rose-950/60 backdrop-blur-md shadow-lg mb-6">
+            <span class="text-amber-300 text-xs">✦</span>
+            <span class="font-serif-luxury tracking-widest uppercase text-xs sm:text-sm text-amber-200">9 December</span>
+            <span class="text-amber-300 text-xs">✦</span>
+        </div>
+
+        <!-- Intro Headline -->
+        <h1 class="font-bengali text-2xl sm:text-4xl font-semibold text-rose-50 mb-2 drop-shadow-lg">
+            তোমার জন্য একটি বিশেষ সারপ্রাইজ...
+        </h1>
+        <p class="font-script text-2xl sm:text-3xl text-amber-300/90 mb-10">
+            A Special Surprise For My Beloved Wife
+        </p>
+
+        <!-- Luxury Animated Gift Box -->
+        <div id="gift-trigger" class="gift-wrapper mb-10" role="button" tabindex="0" aria-label="Open Birthday Surprise Gift">
+            <div class="gift-aura"></div>
+            <div class="gift-box">
+                <div class="gift-lid">
+                    <div class="gift-lid-ribbon"></div>
+                    <div class="gift-bow">
+                        <div class="bow-loop left"></div>
+                        <div class="bow-loop right"></div>
+                        <div class="bow-knot"></div>
+                    </div>
+                </div>
+                <div class="gift-body">
+                    <div class="gift-ribbon-v"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Glowing Open Button -->
+        <button id="open-btn" class="btn-luxury px-8 py-3.5 rounded-full text-base sm:text-lg font-semibold text-amber-100 tracking-wide cursor-pointer">
+            সারপ্রাইজটি খুলুন ❤️
+        </button>
+
+        <p class="mt-5 text-xs text-rose-200/60 tracking-wide">
+            গিফট বক্সে বা বাটনে ক্লিক করো ✨
+        </p>
+    </section>
+
+    <!-- ==========================================================
+         STAGE 2: THE GRAND BIRTHDAY CELEBRATION
+         ========================================================== -->
+    <main id="stage-2" class="relative z-10 hidden w-full max-w-3xl mx-auto px-4 sm:px-6 pt-12 pb-20 space-y-12 sm:space-y-16">
+
+        <!-- 1. HERO SECTION -->
+        <header class="text-center space-y-4 fade-up">
+            <div class="inline-flex items-center gap-2 px-4 sm:px-6 py-1.5 rounded-full border border-amber-300/60 bg-gradient-to-r from-rose-950/80 via-red-900/70 to-rose-950/80 shadow-lg">
+                <span class="text-xs sm:text-sm font-medium text-amber-200 tracking-wide">
+                    ✨ First Birthday After Marriage • 9 December ✨
+                </span>
+            </div>
+
+            <h1 class="font-bengali text-4xl sm:text-6xl font-bold leading-tight gold-text drop-shadow-xl pt-2">
+                শুভ জন্মদিন আমার ভালোবাসা!
+            </h1>
+
+            <p class="font-script text-3xl sm:text-5xl text-rose-200 drop-shadow">
+                Happy Birthday, My Dear Wife
+            </p>
+
+            <p class="text-xs sm:text-sm text-rose-200/75 max-w-md mx-auto">
+                (স্ক্রিনের যেকোনো জায়গায় ট্যাপ করো — ভালোবাসার ফুলঝুরি দেখতে পাবে ❤️)
+            </p>
+        </header>
+
+        <!-- 2. INTERACTIVE BIRTHDAY CAKE SECTION -->
+        <section class="luxury-card rounded-3xl p-6 sm:p-10 text-center space-y-6 fade-up">
+            <div class="space-y-1">
+                <h2 class="font-bengali text-2xl sm:text-3xl font-semibold text-amber-200">
+                    চলো জন্মদিনের কেক কাটি 🎂
+                </h2>
+                <p class="text-sm text-rose-200/80">
+                    চোখ বন্ধ করে সুন্দর একটি উইশ করো, তারপর মোমবাতি নেভাও
+                </p>
+            </div>
+
+            <!-- CSS Multi-Tier Red Velvet & Gold Cake -->
+            <div class="cake-container my-4">
+                <div class="candles-row">
+                    <!-- Candle 1 -->
+                    <div class="candle">
+                        <div class="wick"></div>
+                        <div class="flame"></div>
+                        <div class="smoke"></div>
+                    </div>
+                    <!-- Candle 2 -->
+                    <div class="candle">
+                        <div class="wick"></div>
+                        <div class="flame"></div>
+                        <div class="smoke"></div>
+                    </div>
+                    <!-- Candle 3 -->
+                    <div class="candle">
+                        <div class="wick"></div>
+                        <div class="flame"></div>
+                        <div class="smoke"></div>
+                    </div>
+                </div>
+
+                <!-- Top Tier -->
+                <div class="cake-tier-top">
+                    <div class="frosting"></div>
+                    <div class="gold-dots">
+                        <span class="gold-dot"></span>
+                        <span class="gold-dot"></span>
+                        <span class="gold-dot"></span>
+                        <span class="gold-dot"></span>
+                    </div>
+                </div>
+
+                <!-- Bottom Tier -->
+                <div class="cake-tier-bottom">
+                    <div class="frosting"></div>
+                    <div class="gold-dots">
+                        <span class="gold-dot"></span>
+                        <span class="gold-dot"></span>
+                        <span class="gold-dot"></span>
+                        <span class="gold-dot"></span>
+                        <span class="gold-dot"></span>
+                        <span class="gold-dot"></span>
+                    </div>
+                </div>
+
+                <!-- Gold Plate -->
+                <div class="cake-plate"></div>
+            </div>
+
+            <!-- Blow Candles Button -->
+            <div>
+                <button id="blow-btn" class="btn-luxury px-7 py-3 rounded-full text-sm sm:text-base font-semibold text-amber-100 cursor-pointer">
+                    মোমবাতি নিভিয়ে উইশ করো 🕯️
+                </button>
+            </div>
+
+            <!-- Wish Banner (Hidden until candles are blown out) -->
+            <div id="wish-banner" class="hidden pt-2">
+                <div class="inline-block px-6 py-3 rounded-2xl bg-gradient-to-r from-rose-900/90 via-red-800/90 to-rose-900/90 border border-amber-300/70 shadow-xl animate-bounce">
+                    <p class="font-bengali text-lg sm:text-xl font-bold text-amber-200">
+                        তোমার সব স্বপ্ন পূরণ হোক! ❤️
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. LUXURY PHOTO FRAME CARD -->
+        <section class="luxury-card rounded-3xl p-5 sm:p-8 text-center fade-up">
+            <!-- Double Champagne-Gold Border Frame -->
+            <div class="relative p-2.5 sm:p-3.5 rounded-2xl border-2 border-amber-300/70 bg-gradient-to-br from-rose-950/90 to-black/70 shadow-2xl">
+                <div class="relative rounded-xl border border-amber-200/40 overflow-hidden aspect-[4/3] sm:aspect-[16/10] flex items-center justify-center bg-gradient-to-b from-[#3d0410] via-[#5c0618] to-[#240208]">
+
+                    <!-- Glowing Corner Ornaments -->
+                    <span class="absolute top-2.5 left-3 text-amber-300/80 text-lg select-none">❦</span>
+                    <span class="absolute top-2.5 right-3 text-amber-300/80 text-lg select-none transform scale-x-[-1]">❦</span>
+                    <span class="absolute bottom-2.5 left-3 text-amber-300/80 text-lg select-none transform scale-y-[-1]">❦</span>
+                    <span class="absolute bottom-2.5 right-3 text-amber-300/80 text-lg select-none transform scale-[-1]">❦</span>
+
+                    <!-- REPLACE IMAGE URL HERE:
+                         To use your own photo, replace the SVG below with:
+                         <img src="YOUR_PHOTO_LINK_HERE.jpg" alt="Our Photo" class="w-full h-full object-cover" />
+                    -->
+                    <svg viewBox="0 0 400 260" class="w-full h-full max-w-md p-4" xmlns="http://www.w3.org/2000/svg" aria-label="Romantic Couple & Rose Illustration">
+                        <defs>
+                            <radialGradient id="moonGlow" cx="50%" cy="45%" r="50%">
+                                <stop offset="0%" stop-color="#ffd700" stop-opacity="0.35"/>
+                                <stop offset="60%" stop-color="#c9184a" stop-opacity="0.15"/>
+                                <stop offset="100%" stop-color="#1a0206" stop-opacity="0"/>
+                            </radialGradient>
+                            <linearGradient id="goldHeart" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#fff0b3"/>
+                                <stop offset="50%" stop-color="#ffd700"/>
+                                <stop offset="100%" stop-color="#c99232"/>
+                            </linearGradient>
+                            <linearGradient id="rubyRose" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#ff4d6d"/>
+                                <stop offset="55%" stop-color="#c9184a"/>
+                                <stop offset="100%" stop-color="#6b0016"/>
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Soft Glowing Aura -->
+                        <circle cx="200" cy="125" r="105" fill="url(#moonGlow)"/>
+
+                        <!-- Delicate Golden Heart Outline -->
+                        <path d="M200 210 C150 175, 105 140, 105 98 C105 70, 128 52, 155 52 C175 52, 190 64, 200 78 C210 64, 225 52, 245 52 C272 52, 295 70, 295 98 C295 140, 250 175, 200 210 Z"
+                              fill="rgba(201, 24, 74, 0.22)" stroke="url(#goldHeart)" stroke-width="2.5"/>
+
+                        <!-- Stylized Crimson Rose at Center -->
+                        <g transform="translate(200, 122)">
+                            <circle cx="0" cy="0" r="34" fill="url(#rubyRose)" opacity="0.9"/>
+                            <path d="M-24,-6 C-18,-28 18,-28 24,-6 C28,12 12,26 0,26 C-12,26 -28,12 -24,-6 Z" fill="#a40622" opacity="0.85"/>
+                            <path d="M-15,-4 C-10,-18 10,-18 15,-4 C18,8 8,16 0,16 C-8,16 -18,8 -15,-4 Z" fill="#e01e48"/>
+                            <path d="M-7,-2 C-4,-10 6,-10 8,-2 C10,5 4,10 -1,9 C-6,8 -9,3 -7,-2 Z" fill="#ff758f"/>
+                            <!-- Gold Leaves -->
+                            <path d="M-28,22 Q-48,14 -42,34 Q-26,38 -20,26 Z" fill="url(#goldHeart)" opacity="0.85"/>
+                            <path d="M28,22 Q48,14 42,34 Q26,38 20,26 Z" fill="url(#goldHeart)" opacity="0.85"/>
+                        </g>
+
+                        <!-- Twinkling Gold Stars -->
+                        <circle cx="85" cy="70" r="2" fill="#ffe28a"/>
+                        <circle cx="315" cy="75" r="2.2" fill="#ffe28a"/>
+                        <circle cx="115" cy="195" r="1.8" fill="#ffe28a"/>
+                        <circle cx="290" cy="190" r="2" fill="#ffe28a"/>
+
+                        <!-- Subtle Script Text -->
+                        <text x="200" y="242" text-anchor="middle" fill="#f5d08a" font-family="Great Vibes, cursive" font-size="22" opacity="0.9">
+                            Forever Together
+                        </text>
+                    </svg>
+                </div>
+            </div>
+
+            <p class="font-bengali text-lg sm:text-xl font-medium text-amber-200 mt-5">
+                আমাদের একসাথে পথচলার প্রথম জন্মদিন ❤️
+            </p>
+        </section>
+
+        <!-- 4. INTERACTIVE LOVE LETTER (WAX-SEALED CARD) -->
+        <section class="luxury-card rounded-3xl p-6 sm:p-10 text-center space-y-5 fade-up">
+            <div class="space-y-1">
+                <span class="text-xs uppercase tracking-[0.25em] text-amber-300/80 font-serif-luxury">A Letter From My Heart</span>
+                <h2 class="font-bengali text-2xl sm:text-3xl font-semibold text-rose-50">
+                    তোমার জন্য আমার চিঠি 💌
+                </h2>
+            </div>
+
+            <!-- Wax Seal Button -->
+            <div class="flex flex-col items-center">
+                <button id="letter-toggle" class="wax-seal cursor-pointer" aria-expanded="false" aria-controls="letter-body">
+                    <span class="text-2xl select-none">❤️</span>
+                </button>
+                <p id="letter-hint" class="mt-3 text-xs sm:text-sm text-amber-200/85">
+                    চিঠিটি পড়তে লাল সিলে ক্লিক করো
+                </p>
+            </div>
+
+            <!-- Expandable Letter Body -->
+            <div id="letter-body" class="letter-content">
+                <div class="mt-4 p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-rose-950/85 to-[#240208]/95 border border-amber-300/40 text-left sm:text-center shadow-inner">
+                    <p id="letter-text" class="font-bengali text-base sm:text-lg leading-relaxed sm:leading-loose text-rose-50/95 min-h-[110px]"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. REPLAY CELEBRATION FOOTER -->
+        <footer class="text-center space-y-5 pt-4 fade-up">
+            <button id="replay-btn" class="btn-luxury px-7 py-3 rounded-full text-sm sm:text-base font-semibold text-amber-100 cursor-pointer">
+                আবার উদযাপন করো 🎆
+            </button>
+            <p class="font-script text-2xl text-amber-300/80">
+                Made with endless love for you
+            </p>
+        </footer>
+    </main>
+
+    <!-- ==========================================================
+         JAVASCRIPT: CANVAS EFFECTS, WEB AUDIO MUSIC BOX & LOGIC
+         ========================================================== -->
+    <script>
+        /* =========================================================
+           1. WEB AUDIO API — GENTLE MUSIC BOX ("HAPPY BIRTHDAY")
+           ========================================================= */
+        const AudioEngine = (() => {
+            let ctx = null;
+            let isMuted = false;
+            let isPlaying = false;
+            let timerId = null;
+
+            // Frequencies for Happy Birthday melody (in Hz)
+            const NOTES = {
+                C4: 261.63, D4: 293.66, E4: 329.63, F4: 349.23,
+                G4: 392.00, A4: 440.00, Bb4: 466.16, C5: 523.25
+            };
+
+            // [note, duration in beats]
+            const MELODY = [
+                ['C4', 0.75], ['C4', 0.25], ['D4', 1], ['C4', 1], ['F4', 1], ['E4', 2],
+                ['C4', 0.75], ['C4', 0.25], ['D4', 1], ['C4', 1], ['G4', 1], ['F4', 2],
+                ['C4', 0.75], ['C4', 0.25], ['C5', 1], ['A4', 1], ['F4', 1], ['E4', 1], ['D4', 1.5],
+                ['Bb4', 0.75], ['Bb4', 0.25], ['A4', 1], ['F4', 1], ['G4', 1], ['F4', 2.5]
+            ];
+
+            function init() {
+                if (!ctx) {
+                    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                    ctx = new AudioCtx();
+                }
+                if (ctx.state === 'suspended') {
+                    ctx.resume();
+                }
+            }
+
+            // Soft music-box chime tone
+            function playTone(freq, startTime, duration, volume = 0.14) {
+                if (!ctx || isMuted) return;
+                try {
+                    const osc = ctx.createOscillator();
+                    const harmonic = ctx.createOscillator();
+                    const gain = ctx.createGain();
+
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(freq, startTime);
+
+                    harmonic.type = 'triangle';
+                    harmonic.frequency.setValueAtTime(freq * 2, startTime);
+
+                    const harmGain = ctx.createGain();
+                    harmGain.gain.setValueAtTime(0.22, startTime);
+
+                    gain.gain.setValueAtTime(0.0001, startTime);
+                    gain.gain.exponentialRampToValueAtTime(volume, startTime + 0.03);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
+                    osc.connect(gain);
+                    harmonic.connect(harmGain);
+                    harmGain.connect(gain);
+                    gain.connect(ctx.destination);
+
+                    osc.start(startTime);
+                    harmonic.start(startTime);
+                    osc.stop(startTime + duration + 0.05);
+                    harmonic.stop(startTime + duration + 0.05);
+                } catch (e) {
+                    // Fail silently if audio context is restricted
+                }
+            }
+
+            function scheduleLoop() {
+                if (!isPlaying) return;
+                init();
+                const beat = 0.44;
+                let now = ctx.currentTime + 0.1;
+
+                MELODY.forEach(([note, dur]) => {
+                    playTone(NOTES[note], now, dur * beat * 1.15, 0.12);
+                    now += dur * beat;
+                });
+
+                const totalMs = (now - ctx.currentTime) * 1000 + 800;
+                timerId = setTimeout(scheduleLoop, totalMs);
+            }
+
+            function start() {
+                init();
+                if (isPlaying) return;
+                isPlaying = true;
+                scheduleLoop();
+            }
+
+            function playSparkleChime() {
+                init();
+                if (isMuted) return;
+                const now = ctx.currentTime;
+                [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+                    playTone(f, now + i * 0.07, 0.45, 0.1);
+                });
+            }
+
+            function toggleMute() {
+                isMuted = !isMuted;
+                return isMuted;
+            }
+
+            return { start, playSparkleChime, toggleMute };
+        })();
+
+        /* =========================================================
+           2. HTML5 CANVAS — PETALS, SPARKLES & HEART FIREWORKS
+           ========================================================= */
+        const canvas = document.getElementById('bg-canvas');
+        const c = canvas.getContext('2d');
+        let W = 0, H = 0;
+        let stage = 1;
+
+        const petals = [];
+        const sparkles = [];
+        const particles = [];
+
+        function resizeCanvas() {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            W = window.innerWidth;
+            H = window.innerHeight;
+            canvas.width = W * dpr;
+            canvas.height = H * dpr;
+            c.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        // Create falling crimson rose petal
+        function createPetal(randomY = false) {
+            return {
+                x: Math.random() * W,
+                y: randomY ? Math.random() * H : -20,
+                size: 6 + Math.random() * 8,
+                speedY: 0.7 + Math.random() * 1.1,
+                speedX: (Math.random() - 0.5) * 0.8,
+                angle: Math.random() * Math.PI * 2,
+                spin: (Math.random() - 0.5) * 0.03,
+                color: Math.random() > 0.35 ? '#c9184a' : '#9e0b2e',
+                alpha: 0.55 + Math.random() * 0.35
+            };
+        }
+
+        // Create drifting golden sparkle
+        function createSparkle() {
+            return {
+                x: Math.random() * W,
+                y: Math.random() * H,
+                r: 0.8 + Math.random() * 2,
+                vx: (Math.random() - 0.5) * 0.25,
+                vy: -0.15 - Math.random() * 0.35,
+                phase: Math.random() * Math.PI * 2
+            };
+        }
+
+        // Spawn Heart-Shaped Firework Burst
+        function spawnHeartFirework(cx, cy, scale = 1) {
+            const count = 42;
+            const colors = ['#ff4d6d', '#c9184a', '#ffd700', '#f5d08a', '#ff8fa3'];
+            for (let i = 0; i < count; i++) {
+                const t = (Math.PI * 2 * i) / count;
+                // Parametric heart equation
+                const hx = 16 * Math.pow(Math.sin(t), 3);
+                const hy = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
+                const speed = (0.14 + Math.random() * 0.05) * scale;
+                particles.push({
+                    x: cx,
+                    y: cy,
+                    vx: hx * speed,
+                    vy: hy * speed,
+                    size: 2.2 + Math.random() * 2.2,
+                    color: colors[i % colors.length],
+                    alpha: 1,
+                    decay: 0.012 + Math.random() * 0.008,
+                    gravity: 0.028,
+                    isHeart: Math.random() > 0.65
+                });
+            }
+        }
+
+        // Spawn Tap / Click Mini Burst
+        function spawnTapBurst(x, y) {
+            const colors = ['#ff4d6d', '#ffd700', '#f5d08a', '#ff758f'];
+            for (let i = 0; i < 16; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = 1.5 + Math.random() * 3.5;
+                particles.push({
+                    x,
+                    y,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - 0.8,
+                    size: 2.5 + Math.random() * 2.5,
+                    color: colors[i % colors.length],
+                    alpha: 1,
+                    decay: 0.02 + Math.random() * 0.015,
+                    gravity: 0.05,
+                    isHeart: i % 2 === 0
+                });
+            }
+        }
+
+        // Grand Celebration Firework Shower
+        function launchGrandFireworks() {
+            for (let i = 0; i < 6; i++) {
+                setTimeout(() => {
+                    const rx = W * (0.18 + Math.random() * 0.64);
+                    const ry = H * (0.18 + Math.random() * 0.42);
+                    spawnHeartFirework(rx, ry, 0.9 + Math.random() * 0.4);
+                }, i * 360);
+            }
+        }
+
+        // Draw tiny heart shape on canvas
+        function drawMiniHeart(x, y, size, color, alpha) {
+            c.save();
+            c.globalAlpha = alpha;
+            c.fillStyle = color;
+            c.translate(x, y);
+            c.beginPath();
+            c.moveTo(0, size * 0.3);
+            c.bezierCurveTo(-size, -size * 0.6, -size * 1.4, size * 0.6, 0, size * 1.4);
+            c.bezierCurveTo(size * 1.4, size * 0.6, size, -size * 0.6, 0, size * 0.3);
+            c.fill();
+            c.restore();
+        }
+
+        function initCanvasEntities() {
+            petals.length = 0;
+            sparkles.length = 0;
+            const petalCount = W < 640 ? 22 : 36;
+            const sparkleCount = W < 640 ? 35 : 60;
+            for (let i = 0; i < petalCount; i++) petals.push(createPetal(true));
+            for (let i = 0; i < sparkleCount; i++) sparkles.push(createSparkle());
+        }
+
+        let autoFireworkTimer = 0;
+
+        function animate() {
+            c.clearRect(0, 0, W, H);
+
+            // 1. Twinkling Golden Sparkles
+            for (let i = 0; i < sparkles.length; i++) {
+                const s = sparkles[i];
+                s.x += s.vx;
+                s.y += s.vy;
+                s.phase += 0.04;
+                if (s.y < -5) { s.y = H + 5; s.x = Math.random() * W; }
+                const alpha = 0.25 + 0.55 * Math.abs(Math.sin(s.phase));
+                c.beginPath();
+                c.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                c.fillStyle = `rgba(255, 224, 130, ${alpha})`;
+                c.fill();
+            }
+
+            // 2. Falling Crimson Rose Petals
+            for (let i = 0; i < petals.length; i++) {
+                const p = petals[i];
+                p.y += p.speedY;
+                p.x += p.speedX + Math.sin(p.angle) * 0.4;
+                p.angle += p.spin;
+                if (p.y > H + 20) {
+                    petals[i] = createPetal(false);
+                }
+                c.save();
+                c.translate(p.x, p.y);
+                c.rotate(p.angle);
+                c.globalAlpha = p.alpha;
+                c.fillStyle = p.color;
+                c.beginPath();
+                c.ellipse(0, 0, p.size, p.size * 0.55, 0, 0, Math.PI * 2);
+                c.fill();
+                c.restore();
+            }
+
+            // 3. Periodic Ambient Heart Fireworks in Stage 2
+            if (stage === 2) {
+                autoFireworkTimer++;
+                if (autoFireworkTimer > 150) {
+                    autoFireworkTimer = 0;
+                    spawnHeartFirework(
+                        W * (0.15 + Math.random() * 0.7),
+                        H * (0.15 + Math.random() * 0.38),
+                        0.85
+                    );
+                }
+            }
+
+            // 4. Active Burst Particles
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const pt = particles[i];
+                pt.x += pt.vx;
+                pt.y += pt.vy;
+                pt.vy += pt.gravity;
+                pt.alpha -= pt.decay;
+
+                if (pt.alpha <= 0) {
+                    particles.splice(i, 1);
+                    continue;
+                }
+
+                if (pt.isHeart) {
+                    drawMiniHeart(pt.x, pt.y, pt.size * 1.2, pt.color, pt.alpha);
+                } else {
+                    c.save();
+                    c.globalAlpha = pt.alpha;
+                    c.fillStyle = pt.color;
+                    c.beginPath();
+                    c.arc(pt.x, pt.y, pt.size, 0, Math.PI * 2);
+                    c.fill();
+                    c.restore();
+                }
+            }
+
+            requestAnimationFrame(animate);
+        }
+
+        /* =========================================================
+           3. INTERACTIVE STAGE TRANSITIONS & UI EVENTS
+           ========================================================= */
+        const stage1 = document.getElementById('stage-1');
+        const stage2 = document.getElementById('stage-2');
+        const giftTrigger = document.getElementById('gift-trigger');
+        const openBtn = document.getElementById('open-btn');
+        const audioToggle = document.getElementById('audio-toggle');
+        const audioIcon = document.getElementById('audio-icon');
+        const audioLabel = document.getElementById('audio-label');
+
+        let isOpened = false;
+
+        function openSurprise() {
+            if (isOpened) return;
+            isOpened = true;
+
+            // Animate gift lid & burst sparks
+            giftTrigger.classList.add('gift-open');
+            AudioEngine.playSparkleChime();
+            AudioEngine.start();
+
+            const rect = giftTrigger.getBoundingClientRect();
+            spawnHeartFirework(rect.left + rect.width / 2, rect.top + rect.height / 2, 1.15);
+
+            // Show floating audio button
+            audioToggle.classList.remove('hidden');
+            audioToggle.classList.add('flex');
+
+            // Smooth transition to Stage 2
+            setTimeout(() => {
+                stage1.style.opacity = '0';
+                setTimeout(() => {
+                    stage1.classList.add('hidden');
+                    stage2.classList.remove('hidden');
+                    stage = 2;
+                    window.scrollTo({ top: 0, behavior: 'instant' });
+
+                    // Trigger staggered fade-in animations
+                    const fadeEls = document.querySelectorAll('.fade-up');
+                    fadeEls.forEach((el, idx) => {
+                        setTimeout(() => el.classList.add('visible'), idx * 180 + 80);
+                    });
+
+                    launchGrandFireworks();
+                }, 650);
+            }, 650);
+        }
+
+        giftTrigger.addEventListener('click', openSurprise);
+        giftTrigger.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') openSurprise();
+        });
+        openBtn.addEventListener('click', openSurprise);
+
+        // Audio Mute/Unmute Toggle
+        audioToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const muted = AudioEngine.toggleMute();
+            audioIcon.textContent = muted ? '🔇' : '🔊';
+            audioLabel.textContent = muted ? 'মিউজিক বন্ধ' : 'মিউজিক চালু';
+        });
+
+        // Tap / Click anywhere in Stage 2 for mini heart & gold burst
+        document.addEventListener('pointerdown', (e) => {
+            if (stage === 2) {
+                spawnTapBurst(e.clientX, e.clientY);
+            }
+        });
+
+        // Blow Out Candles Interaction
+        const blowBtn = document.getElementById('blow-btn');
+        const wishBanner = document.getElementById('wish-banner');
+        let candlesOut = false;
+
+        blowBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            if (candlesOut) return;
+            candlesOut = true;
+
+            const flames = document.querySelectorAll('.flame');
+            const smokes = document.querySelectorAll('.smoke');
+
+            flames.forEach((f, i) => {
+                setTimeout(() => {
+                    f.classList.add('out');
+                    smokes[i].classList.add('rising');
+                }, i * 120);
+            });
+
+            AudioEngine.playSparkleChime();
+            blowBtn.textContent = 'উইশ করা হয়ে গেছে! ✨';
+            blowBtn.disabled = true;
+            blowBtn.classList.add('opacity-70', 'cursor-default');
+
+            setTimeout(() => {
+                wishBanner.classList.remove('hidden');
+                launchGrandFireworks();
+            }, 450);
+        });
+
+        // Interactive Wax-Sealed Love Letter with Typewriter Effect
+        const letterToggle = document.getElementById('letter-toggle');
+        const letterBody = document.getElementById('letter-body');
+        const letterText = document.getElementById('letter-text');
+        const letterHint = document.getElementById('letter-hint');
+
+        const FULL_LETTER = "প্রিয়তমা, বিয়ের পর এটা তোমার প্রথম জন্মদিন। আমার জীবনে আসার জন্য এবং প্রতিটি দিনকে এত সুন্দর করে তোলার জন্য ধন্যবাদ। সারাজীবন এভাবেই হাতে হাত রেখে তোমার সবগুলো জন্মদিন একসাথে কাটাতে চাই। অনেক অনেক ভালোবাসা! — তোমারই ❤️";
+        let letterOpened = false;
+
+        letterToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const isOpen = letterBody.classList.toggle('open');
+            letterToggle.setAttribute('aria-expanded', String(isOpen));
+            letterHint.textContent = isOpen ? 'চিঠিটি বন্ধ করতে আবার ক্লিক করো' : 'চিঠিটি পড়তে লাল সিলে ক্লিক করো';
+
+            if (isOpen && !letterOpened) {
+                letterOpened = true;
+                AudioEngine.playSparkleChime();
+                // Gentle typewriter reveal
+                let idx = 0;
+                letterText.textContent = '';
+                const typeInterval = setInterval(() => {
+                    letterText.textContent += FULL_LETTER[idx];
+                    idx++;
+                    if (idx >= FULL_LETTER.length) clearInterval(typeInterval);
+                }, 32);
+            }
+        });
+
+        // Replay Fireworks Button
+        document.getElementById('replay-btn').addEventListener('click', (e) => {
+            e.stopPropagation();
+            AudioEngine.playSparkleChime();
+            launchGrandFireworks();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Initialize on Window Load
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+            initCanvasEntities();
+        });
+
+        window.onload = () => {
+            resizeCanvas();
+            initCanvasEntities();
+            animate();
+        };
+    </script>
+</body>
+</html>
